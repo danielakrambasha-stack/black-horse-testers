@@ -214,5 +214,14 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "karim",
+    "platform": "web",
+    "profile": "Egyptian buyer, 38, accountant in Nasr City, reads Egyptian Arabic, mid-range Samsung, opens links from Facebook and WhatsApp ads, budget-minded, distrusts brokers until he sees real prices and a real person.",
+    "goal": "Find a unit or compound that fits his budget, understand the price, down payment and installment plan, check that the broker is real, then contact him on WhatsApp or by phone in under three minutes. Report anything in Arabic that reads wrong, every place the layout is not right to left, and every step that makes him leave.",
+    "locale": "ar-EG",
+    "geo": [30.0566, 31.3301],
+    "device": {"name": "Galaxy A55, Chrome (Chromium)", "emulate": "Galaxy A55", "theme": "light"}
   }
 ]
